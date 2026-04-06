@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+
+# Test/cache tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and runtime artifacts
+*.log
+*.jsonl
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Generated scraper outputs
+data/product_payloads.json
+data/inventories/*.json
+data/vehicle_links.json
+data/dealer_contacts.csv
+data/progress.json
+
+*.pub
+AT-Dealer-Feeds-Scraper
